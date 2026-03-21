@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Me chamo josé Neto, tenho 17 anos. Estou cursando o 3° Ensino Médio. Atualmente, estou realizando cursos de desenvolvimento de sistemas do intermediario - avançado. Sou apaixonado por tecnologia.
+Me chamo josé Neto, tenho 17 anos. Estou cursando o 3° Ensino Médio. Atualmente, estou realizando cursos de desenvolvimento de sistemas do intermediario - avançado. Sou apaixonado por Dona alice(Minha futura esposa).
 
 <p align="left">
     </a> 
